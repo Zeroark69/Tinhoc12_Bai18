@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Ký CLB - Trường THPT Nguyễn Đình Chiểu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <img src="img/logo.jpg" alt="Logo trường">
+            <span>CLB THPT Nguyễn Đình Chiểu</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Trang chủ</a>
+            <div class="dropdown">
+                <button type="button" class="dropdown-btn">
+                    Câu lạc bộ <span class="arrow-down">&#9662;</span>
+                </button>
+                <div class="dropdown-menu">
+                    <a href="clb-thethao.html">CLB Thể Thao</a>
+                    <a href="clb-nghethuat.html">CLB Nghệ Thuật</a>
+                </div>
+            </div>
+
+            <a href="dang-ky.html" class="nav-register-btn active">Đăng ký &rarr;</a>
+        </div>
+    </nav>
+
+    <main class="register-page-wrapper">
+        <section class="home-register">
+            <div class="register-header">
+                <span class="club-badge">Gia nhập ngay</span>
+                <h2>Đăng Ký Tham Gia Câu Lạc Bộ</h2>
+                <p>Chọn câu lạc bộ bạn yêu thích để nhận lịch sinh hoạt và buổi gặp mặt làm quen từ Ban chủ nhiệm.</p>
+            </div>
+
+            <form class="register-form"
+                onsubmit="event.preventDefault(); alert('Đăng ký thành công! Ban chủ nhiệm CLB sẽ sớm liên hệ với bạn.'); this.reset();">
+                <input type="text" placeholder="Họ và tên của bạn" required>
+                <input type="text" placeholder="Lớp (Ví dụ: 12A1)" required>
+                <select required>
+                    <option value="">-- Chọn Câu Lạc Bộ muốn tham gia --</option>
+                    <option value="thethao">CLB Thể Thao (Bóng đá, Bóng rổ, Bơi lội...)</option>
+                    <option value="nghethuat">CLB Nghệ Thuật (Hội họa, Âm nhạc, Nhảy...)</option>
+                </select>
+                <button type="submit">Gửi Đăng Ký</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><strong>Liên hệ đăng ký:</strong> Văn phòng Đoàn trường THPT Nguyễn Đình Chiểu | Email:
+            clb@truongthptndc.edu.vn</p>
+        <p>&copy; 2026 Nhóm thực hiện bài tập Tin học 12.</p>
+    </footer>
+
+    <script>
+        const dropBtn = document.querySelector('.dropdown-btn');
+        const dropMenu = document.querySelector('.dropdown-menu');
+
+        dropBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            dropMenu.classList.toggle('show');
+            dropBtn.classList.toggle('open');
+        });
+
+        window.addEventListener('click', () => {
+            dropMenu.classList.remove('show');
+            dropBtn.classList.remove('open');
+        });
+    </script>
+
+</body>
+
+</html>
