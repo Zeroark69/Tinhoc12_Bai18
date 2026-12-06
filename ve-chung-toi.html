@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Về Chúng Tôi - CLB THPT Nguyễn Đình Chiểu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">
+            <img src="img/logo.jpg" alt="Logo trường">
+            <span>CLB THPT Nguyễn Đình Chiểu</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Trang chủ</a>
+
+            <div class="dropdown">
+                <button type="button" class="dropdown-btn">
+                    Câu lạc bộ <span class="arrow-down">&#9662;</span>
+                </button>
+                <div class="dropdown-menu">
+                    <a href="clb-thethao.html">CLB Thể Thao</a>
+                    <a href="clb-nghethuat.html">CLB Nghệ Thuật</a>
+                </div>
+            </div>
+            <a href="ve-chung-toi.html" class="active">Về chúng tôi</a>
+            <a href="dang-ky.html" class="nav-register-btn">Đăng ký &rarr;</a>
+        </div>
+    </nav>
+
+    <header class="club-hero about-hero">
+        <div class="club-hero-content">
+            <span class="club-badge">Sứ mệnh & Cộng đồng</span>
+            <h1>Về Chúng Tôi</h1>
+            <p>Kết nối đam mê, lan tỏa tinh thần học đường năng động và sáng tạo</p>
+        </div>
+    </header>
+
+    <main class="club-container">
+
+        <section class="club-section">
+            <h2 class="section-title">Sứ Mệnh Hoạt Động</h2>
+            <p class="section-desc">
+                Cổng thông tin các câu lạc bộ ngoại khóa Trường THPT Nguyễn Đình Chiểu được xây dựng nhằm mang đến cho
+                học sinh một không gian kết nối rõ ràng, trực quan và truyền cảm hứng. Chúng tôi tin rằng thời học sinh
+                sẽ ý nghĩa hơn khi mỗi bạn đều tìm được nơi để rèn luyện thể chất, nuôi dưỡng năng khiếu nghệ thuật và
+                gắn kết cùng đồng đội.
+            </p>
+        </section>
+
+        <section class="club-section">
+            <h2 class="section-title">Giá Trị Cốt Lõi</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <span class="value-num">01</span>
+                    <h3>Năng Động</h3>
+                    <p>Khuyến khích tinh thần chủ động tham gia, thử sức ở những lĩnh vực mới và giữ nhịp sống học đường
+                        tích cực.</p>
+                </div>
+
+                <div class="value-card">
+                    <span class="value-num">02</span>
+                    <h3>Đam Mê</h3>
+                    <p>Tôn trọng cá tính và sở thích riêng của từng thành viên, tạo môi trường để mọi người cháy hết
+                        mình với sở trường.</p>
+                </div>
+
+                <div class="value-card">
+                    <span class="value-num">03</span>
+                    <h3>Tỏa Sáng</h3>
+                    <p>Đồng hành cùng học sinh trong các buổi tập luyện, sân chơi nội bộ và những giải thưởng tự hào cho
+                        nhà trường.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="club-section info-split">
+            <div class="info-box">
+                <h3>🏫 Đơn Vị Đồng Hành</h3>
+                <ul>
+                    <li><strong>Trường:</strong> THPT Nguyễn Đình Chiểu.</li>
+                    <li><strong>Hỗ trợ & Phối hợp:</strong> Văn phòng Đoàn trường & Ban chủ nhiệm các CLB.</li>
+                    <li><strong>Mục tiêu:</strong> Cập nhật thông tin sinh hoạt và tiếp nhận đăng ký tham gia thuận
+                        tiện.</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3>💻 Đội Ngũ Xây Dựng</h3>
+                <ul>
+                    <li><strong>Dự án:</strong> Sản phẩm thực hành Tin học 12 – Cổng giới thiệu CLB ngoại khóa.</li>
+                    <li><strong>Thiết kế:</strong> Tối ưu giao diện trực quan, dễ điều hướng trên nhiều màn hình.</li>
+                    <li><strong>Liên hệ:</strong> clb@truongthptndc.edu.vn.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="club-section cta-back-box">
+            <h2>Đã sẵn sàng chọn CLB cho riêng mình?</h2>
+            <p>Khám phá danh sách câu lạc bộ hoặc gửi thông tin đăng ký ngay hôm nay.</p>
+            <a href="dang-ky.html" class="btn-more">Đăng ký tham gia ngay &rarr;</a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p><strong>Liên hệ đăng ký:</strong> Văn phòng Đoàn trường THPT Nguyễn Đình Chiểu | Email:
+            clb@truongthptndc.edu.vn</p>
+        <p>&copy; 2026 Nhóm thực hiện bài tập Tin học 12.</p>
+    </footer>
+
+    <script>
+        const dropBtn = document.querySelector('.dropdown-btn');
+        const dropMenu = document.querySelector('.dropdown-menu');
+
+        dropBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            dropMenu.classList.toggle('show');
+            dropBtn.classList.toggle('open');
+        });
+
+        window.addEventListener('click', () => {
+            dropMenu.classList.remove('show');
+            dropBtn.classList.remove('open');
+        });
+    </script>
+
+</body>
+
+</html>
