@@ -25,6 +25,7 @@
                     <a href="clb-thethao.html">CLB Thể Thao</a>
                     <a href="clb-nghethuat.html">CLB Nghệ Thuật</a>
                 </div>
+                <a href="ve-chung-toi.html">Về chúng tôi</a>
                 <a href="dang-ky.html" class="nav-register-btn active">Đăng ký &rarr;</a>
             </div>
     </nav>
@@ -91,21 +92,32 @@
             <span class="overlay-tag"> Ngoại khóa học đường</span>
             <h2>CÂU LẠC BỘ NGOẠI KHÓA</h2>
             <p>Khám phá không gian hoạt động, kết nối đồng đội và lưu giữ thanh xuân.</p>
-            <span class="overlay-cta">Nhấn để vào trang</span>
+            <button type="button" class="overlay-cta">Nhấn để vào trang</button>
         </div>
     </div>
 
     <script>
         const overlay = document.getElementById('intro-overlay');
         const SeenOverlay = sessionStorage.getItem('seenOverlay');
-        
+
         if (SeenOverlay === 'true') {
             overlay.style.display = 'none';
+            document.body.style.overflow = '';
+        } else {
+            document.body.style.overflow = 'hidden';
         }
 
-        overlay.addEventListener('click', () => {
+        const enterBtn = document.querySelector('.overlay-cta');
+
+        enterBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
             sessionStorage.setItem('seenOverlay', 'true');
             overlay.classList.add('fade-out');
+
+            setTimeout(() => {
+                overlay.style.display = 'none';
+                document.body.style.overflow = '';
+            }, 400);
         });
 
         const dropBtn = document.querySelector('.dropdown-btn');
