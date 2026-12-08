@@ -23,11 +23,12 @@
                 </button>
                 <div class="dropdown-menu">
                     <a href="clb-thethao.html">CLB Thể Thao</a>
-                    <a href="clb-nghethuat.html">CLB Nghệ Thuật</a>
+                    <a href="clb-amnhac.html">CLB Âm Nhạc</a>
+                    <a href="clb-tienganh.html">CLB Tiếng Anh</a>
                 </div>
-                <a href="ve-chung-toi.html">Về chúng tôi</a>
-                <a href="dang-ky.html" class="nav-register-btn active">Đăng ký &rarr;</a>
             </div>
+            <a href="ve-chung-toi.html">Về chúng tôi</a>
+            <a href="dang-ky.html" class="nav-register-btn active">Đăng ký &rarr;</a>
     </nav>
 
     <header class="header">
@@ -57,23 +58,34 @@
             <p>Khám phá không gian hoạt động, kết nối đồng đội và lưu giữ thanh xuân.</p>
         </div>
         <div class="grid-img">
-            <img src="img/placeholder.jpg" alt="placeholder">
+            <img src="img/amnhac/bieudien.png" alt="Love 12A2 :D">
         </div>
+        
         <div class="grid-img">
             <img src="img/clb-thethao.jpg" alt="CLB Thể thao">
         </div>
         <div class="grid-text">
-            <h2>CLB Thể Thao</h2>
+            <h2>CLB Thể thao</h2>
             <p>Một nơi để các bạn trẻ thể hiện bản thân và rèn luyện sức khỏe.</p>
             <a href="clb-thethao.html" class="btn-more">Khám phá thêm &rarr;</a>
         </div>
+        
         <div class="grid-text">
-            <h2>CLB Nghệ Thuật</h2>
-            <p>Nơi các bạn trẻ thỏa sức sáng tạo và thể hiện tài năng nghệ thuật.</p>
-            <a href="clb-nghethuat.html" class="btn-more">Khám phá thêm &rarr;</a>
+            <h2>CLB Âm nhạc</h2>
+            <p>Nơi các bạn trẻ thỏa sức sáng tạo và thể hiện tài năng âm nhạc.</p>
+            <a href="clb-amnhac.html" class="btn-more">Khám phá thêm &rarr;</a>
         </div>
         <div class="grid-img">
-            <img src="img/clb-nghethuat.jpg" alt="CLB Nghệ thuật">
+            <img src="img/clb-amnhac.png" alt="CLB Âm nhạc">
+        </div>
+
+         <div class="grid-img">
+            <img src="img/clb-tienganh.jpg" alt="CLB Tiếng Anh">
+        </div>
+        <div class="grid-text">
+            <h2>CLB Tiếng Anh</h2>
+            <p>Nơi các bạn trẻ rèn luyện kỹ năng tiếng Anh và khám phá thế giới.</p>
+            <a href="clb-tienganh.html" class="btn-more">Khám phá thêm &rarr;</a>
         </div>
     </main>
 
@@ -97,6 +109,7 @@
     </div>
 
     <script>
+        <!-- Intro Overlay -->
         const overlay = document.getElementById('intro-overlay');
         const SeenOverlay = sessionStorage.getItem('seenOverlay');
 
@@ -120,6 +133,7 @@
             }, 400);
         });
 
+        <!-- Dropdown Menu -->
         const dropBtn = document.querySelector('.dropdown-btn');
         const dropMenu = document.querySelector('.dropdown-menu');
 
